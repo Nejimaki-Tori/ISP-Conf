@@ -1,0 +1,53 @@
+\documentclass[12pt, a4paper]{article}
+
+% Поддержка русского языка
+\usepackage[utf8]{inputenc}
+\usepackage[T2A]{fontenc}
+\usepackage[russian]{babel}
+
+% Настройка полей страницы
+\usepackage[left=2.5cm, right=2.5cm, top=3cm, bottom=3cm]{geometry}
+
+% Пакеты для работы с цветом и таблицами
+\usepackage{xcolor}
+\usepackage{tabularx}
+\usepackage{booktabs} 
+\usepackage{array} % Добавлен для надежной работы выравнивания в таблицах
+
+% Определение акцентного цвета (темно-красный/бордовый)
+\definecolor{accentcolor}{HTML}{C00000}
+
+\begin{document}
+
+\begin{table}[htbp]
+    \centering
+    % Увеличиваем межстрочный интервал внутри таблицы
+    \renewcommand{\arraystretch}{1.6} 
+    
+    % Две равные колонки (X)
+    \begin{tabularx}{\textwidth}{@{} X X @{}}
+        
+        % Верхняя толстая граница
+        \toprule
+        
+        % Заголовки колонок (теперь по центру)
+        % Используем фигурные скобки, чтобы \centering действовал только внутри ячейки
+        {\centering\textbf{\Large Реклама \\ услуг}\par} & 
+        {\centering\textbf{\Large Объяснение ответственности}\par} \\
+        
+        % Средняя тонкая граница
+        \midrule
+        
+        % Левая колонка (Реклама) - выравнивание по левому краю
+        \textit{«Рынок США один из самых крупных рынков в мире. Так почему бы не открыть бизнес и попробовать выйти на новый уровень развития? \textcolor{accentcolor}{\textbf{Наши специалисты дадут вам необходимые советы}}...»} 
+        & 
+        % Правая колонка (Ответственность) - выравнивание по левому краю
+        \textit{«Важно знать, что кадастровый инженер несет административную и уголовную ответственность ... в том числе \textcolor{accentcolor}{\textbf{за недостоверность сведений межевого плана}}, технического плана...»} \\
+        
+        % Нижняя толстая граница
+        \bottomrule
+        
+    \end{tabularx}
+\end{table}
+
+\end{document}
